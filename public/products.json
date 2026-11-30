@@ -35,8 +35,8 @@
     "reference": "GD165/60R14",
     "stock_total": 38,
     "stock_aouina": 4,
-    "stock_dibou": 30,
-    "stock_ariana": 4,
+    "stock_dibou": 26,
+    "stock_ariana": 8,
     "prix": 240
   },
   {
@@ -203,10 +203,10 @@
     "dimension": "175/65R14",
     "marque": "BARUM",
     "reference": "BM175/65R14",
-    "stock_total": 4,
+    "stock_total": 3,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 3,
     "prix": 220
   },
   {
@@ -513,19 +513,19 @@
     "dimension": "185/60R15",
     "marque": "AMINE",
     "reference": "AM185/60R15",
-    "stock_total": 26,
+    "stock_total": 24,
     "stock_aouina": 2,
     "stock_dibou": 18,
-    "stock_ariana": 6,
+    "stock_ariana": 4,
     "prix": 210
   },
   {
     "dimension": "185/60R15",
     "marque": "GOODYEAR",
     "reference": "GD185/60R15",
-    "stock_total": 62,
+    "stock_total": 60,
     "stock_aouina": 4,
-    "stock_dibou": 54,
+    "stock_dibou": 52,
     "stock_ariana": 4,
     "prix": 300
   },
@@ -643,9 +643,9 @@
     "dimension": "185/65R15",
     "marque": "FULDA",
     "reference": "FL185/65R15",
-    "stock_total": 47,
+    "stock_total": 45,
     "stock_aouina": 2,
-    "stock_dibou": 42,
+    "stock_dibou": 40,
     "stock_ariana": 3,
     "prix": 245
   },
@@ -924,9 +924,9 @@
     "marque": "GOODYEAR",
     "reference": "GD195/60R15",
     "stock_total": 4,
-    "stock_aouina": 4,
+    "stock_aouina": 2,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 2,
     "prix": 330
   },
   {
@@ -1033,10 +1033,10 @@
     "dimension": "195/65R15",
     "marque": "WESTLAKE",
     "reference": "WL195/65R15",
-    "stock_total": 3,
+    "stock_total": 2,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 3,
+    "stock_ariana": 2,
     "prix": 240
   },
   {
@@ -1533,10 +1533,10 @@
     "dimension": "205/60R16",
     "marque": "HANKOOK",
     "reference": "HK205/60R16",
-    "stock_total": 4,
+    "stock_total": 8,
     "stock_aouina": 4,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 350
   },
   {
@@ -2623,10 +2623,10 @@
     "dimension": "225/55R18",
     "marque": "HANKOOK",
     "reference": "HK225/55R18",
-    "stock_total": 0,
+    "stock_total": 2,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 2,
     "prix": 500
   },
   {
