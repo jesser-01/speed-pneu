@@ -21,6 +21,16 @@
   },
   {
     "dimension": "155/70R13",
+    "marque": "LASSA",
+    "reference": "LS155/70R13",
+    "stock_total": 10,
+    "stock_aouina": 10,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 220
+  },
+  {
+    "dimension": "155/70R13",
     "marque": "RADIAL",
     "reference": "RD155/70R13",
     "stock_total": 0,
@@ -144,9 +154,9 @@
     "marque": "SEMPERIT",
     "reference": "SP165/70R14",
     "stock_total": 0,
-    "stock_aouina": 0,
+    "stock_aouina": 2,
     "stock_dibou": -2,
-    "stock_ariana": 2,
+    "stock_ariana": 0,
     "prix": 240
   },
   {
@@ -403,8 +413,8 @@
     "dimension": "175/70R14",
     "marque": "NEXEN",
     "reference": "NX175/70R14",
-    "stock_total": 0,
-    "stock_aouina": 0,
+    "stock_total": 16,
+    "stock_aouina": 16,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 230
@@ -534,9 +544,9 @@
     "marque": "HANKOOK",
     "reference": "HK185/60R15",
     "stock_total": 8,
-    "stock_aouina": 4,
+    "stock_aouina": 8,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 0,
     "prix": 290
   },
   {
@@ -691,10 +701,30 @@
   },
   {
     "dimension": "185/65R15",
+    "marque": "NEXEN",
+    "reference": "NX185/65R15",
+    "stock_total": 16,
+    "stock_aouina": 16,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 240
+  },
+  {
+    "dimension": "185/65R15",
     "marque": "RADIAL",
     "reference": "RD185/65R15",
     "stock_total": 0,
     "stock_aouina": 0,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 230
+  },
+  {
+    "dimension": "185/65R15",
+    "marque": "SAILUN",
+    "reference": "SL185/65R15",
+    "stock_total": 8,
+    "stock_aouina": 8,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 230
@@ -723,8 +753,8 @@
     "dimension": "185/70R14",
     "marque": "RADIAL",
     "reference": "RD185/70R14",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 230
@@ -763,8 +793,8 @@
     "dimension": "185R14C",
     "marque": "RADIAL",
     "reference": "RD185R14C",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 330
@@ -1113,8 +1143,8 @@
     "dimension": "195R14C",
     "marque": "RADIAL",
     "reference": "RD195R14C",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 340
@@ -1148,6 +1178,16 @@
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 550
+  },
+  {
+    "dimension": "205/45R17",
+    "marque": "DUNLOP",
+    "reference": "DP205/45R17",
+    "stock_total": 4,
+    "stock_aouina": 4,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 450
   },
   {
     "dimension": "205/45R17",
@@ -1373,8 +1413,8 @@
     "dimension": "205/55R16",
     "marque": "NEXEN",
     "reference": "NX205/55R16",
-    "stock_total": 0,
-    "stock_aouina": 0,
+    "stock_total": 10,
+    "stock_aouina": 10,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 250
@@ -2283,8 +2323,8 @@
     "dimension": "225/45R17",
     "marque": "BRIDGESTONE",
     "reference": "BR225/45R17",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 5,
+    "stock_aouina": 5,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 400
@@ -2393,8 +2433,8 @@
     "dimension": "225/45R18",
     "marque": "HANKOOK",
     "reference": "HK225/45R18",
-    "stock_total": 0,
-    "stock_aouina": 0,
+    "stock_total": 3,
+    "stock_aouina": 3,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 450
@@ -2503,8 +2543,8 @@
     "dimension": "225/50R17",
     "marque": "BRIDGESTONE",
     "reference": "BR225/50R17",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 5,
+    "stock_aouina": 5,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 600
@@ -3133,8 +3173,8 @@
     "dimension": "245/45R18",
     "marque": "HANKOOK",
     "reference": "HK245/45R18",
-    "stock_total": 7,
-    "stock_aouina": 5,
+    "stock_total": 8,
+    "stock_aouina": 6,
     "stock_dibou": 0,
     "stock_ariana": 2,
     "prix": 500
@@ -3464,8 +3504,8 @@
     "marque": "HANKOOK",
     "reference": "HK275/40R20",
     "stock_total": 2,
-    "stock_aouina": 0,
-    "stock_dibou": 2,
+    "stock_aouina": 2,
+    "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 770
   },
