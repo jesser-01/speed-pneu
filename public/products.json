@@ -273,11 +273,11 @@
     "dimension": "175/65R14",
     "marque": "NEXEN",
     "reference": "NX175/65R14",
-    "stock_total": 0,
-    "stock_aouina": 0,
+    "stock_total": 8,
+    "stock_aouina": 8,
     "stock_dibou": 0,
     "stock_ariana": 0,
-    "prix": 200
+    "prix": 210
   },
   {
     "dimension": "175/65R14",
@@ -288,6 +288,16 @@
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 190
+  },
+  {
+    "dimension": "175/65R14",
+    "marque": "SAILUN",
+    "reference": "SL175/65R14",
+    "stock_total": 4,
+    "stock_aouina": 4,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 200
   },
   {
     "dimension": "175/65R14",
@@ -413,8 +423,8 @@
     "dimension": "175/70R14",
     "marque": "NEXEN",
     "reference": "NX175/70R14",
-    "stock_total": 16,
-    "stock_aouina": 16,
+    "stock_total": 24,
+    "stock_aouina": 24,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 230
@@ -703,8 +713,8 @@
     "dimension": "185/65R15",
     "marque": "NEXEN",
     "reference": "NX185/65R15",
-    "stock_total": 16,
-    "stock_aouina": 16,
+    "stock_total": 28,
+    "stock_aouina": 28,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 240
@@ -2188,6 +2198,16 @@
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 380
+  },
+  {
+    "dimension": "215/70R15C",
+    "marque": "SAILUN",
+    "reference": "SL215/70R15C",
+    "stock_total": 4,
+    "stock_aouina": 4,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 410
   },
   {
     "dimension": "215/70R15C",
