@@ -131,6 +131,16 @@
   },
   {
     "dimension": "165/70R13",
+    "marque": "GOODRIDE",
+    "reference": "GR165/70R13",
+    "stock_total": 4,
+    "stock_aouina": 4,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 220
+  },
+  {
+    "dimension": "165/70R13",
     "marque": "LAUFFEN",
     "reference": "LF165/70R13",
     "stock_total": 4,
@@ -158,6 +168,16 @@
     "stock_dibou": -2,
     "stock_ariana": 0,
     "prix": 240
+  },
+  {
+    "dimension": "165/7R13",
+    "marque": "GOODRIDE",
+    "reference": "GR165/7R13",
+    "stock_total": 0,
+    "stock_aouina": 0,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 220
   },
   {
     "dimension": "175/50R15",
