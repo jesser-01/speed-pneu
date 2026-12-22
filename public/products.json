@@ -23,10 +23,10 @@
     "dimension": "155/70R13",
     "marque": "LASSA",
     "reference": "LS155/70R13",
-    "stock_total": 3,
+    "stock_total": 7,
     "stock_aouina": 3,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 220
   },
   {
@@ -94,9 +94,9 @@
     "marque": "SEMPERIT",
     "reference": "SP165/65R14",
     "stock_total": 27,
-    "stock_aouina": 26,
+    "stock_aouina": 22,
     "stock_dibou": 1,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 200
   },
   {
@@ -203,10 +203,10 @@
     "dimension": "175/60R15",
     "marque": "GOODYEAR",
     "reference": "GD175/60R15",
-    "stock_total": 28,
+    "stock_total": 27,
     "stock_aouina": 2,
     "stock_dibou": 21,
-    "stock_ariana": 5,
+    "stock_ariana": 4,
     "prix": 370
   },
   {
@@ -443,10 +443,10 @@
     "dimension": "175/70R14",
     "marque": "NEXEN",
     "reference": "NX175/70R14",
-    "stock_total": 24,
+    "stock_total": 28,
     "stock_aouina": 24,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 230
   },
   {
@@ -733,10 +733,10 @@
     "dimension": "185/65R15",
     "marque": "NEXEN",
     "reference": "NX185/65R15",
-    "stock_total": 22,
+    "stock_total": 27,
     "stock_aouina": 22,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 5,
     "prix": 240
   },
   {
@@ -923,10 +923,10 @@
     "dimension": "195/55R16",
     "marque": "GOODYEAR",
     "reference": "GD195/55R16",
-    "stock_total": 24,
+    "stock_total": 20,
     "stock_aouina": 8,
-    "stock_dibou": 16,
-    "stock_ariana": 0,
+    "stock_dibou": 20,
+    "stock_ariana": -8,
     "prix": 370
   },
   {
@@ -1184,9 +1184,9 @@
     "marque": "AMINE",
     "reference": "AM195R15C",
     "stock_total": 5,
-    "stock_aouina": 2,
+    "stock_aouina": 4,
     "stock_dibou": 0,
-    "stock_ariana": 3,
+    "stock_ariana": 1,
     "prix": 340
   },
   {
@@ -1443,10 +1443,10 @@
     "dimension": "205/55R16",
     "marque": "NEXEN",
     "reference": "NX205/55R16",
-    "stock_total": 10,
+    "stock_total": 14,
     "stock_aouina": 10,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 250
   },
   {
@@ -1613,10 +1613,10 @@
     "dimension": "205/60R16",
     "marque": "IRIS",
     "reference": "IR205/60R16",
-    "stock_total": 7,
+    "stock_total": 6,
     "stock_aouina": 3,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 3,
     "prix": 250
   },
   {
@@ -2073,10 +2073,10 @@
     "dimension": "215/65R16",
     "marque": "HANKOOK",
     "reference": "HK215/65R16",
-    "stock_total": 3,
+    "stock_total": 2,
     "stock_aouina": 3,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": -1,
     "prix": 370
   },
   {
@@ -2403,10 +2403,10 @@
     "dimension": "225/45R17",
     "marque": "HANKOOK",
     "reference": "HK225/45R17",
-    "stock_total": 12,
+    "stock_total": 15,
     "stock_aouina": 8,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 7,
     "prix": 380
   },
   {
@@ -2533,10 +2533,10 @@
     "dimension": "225/45R19",
     "marque": "HANKOOK",
     "reference": "HK225/45R19",
-    "stock_total": 4,
+    "stock_total": 8,
     "stock_aouina": 2,
     "stock_dibou": 0,
-    "stock_ariana": 2,
+    "stock_ariana": 6,
     "prix": 650
   },
   {
@@ -2583,10 +2583,10 @@
     "dimension": "225/50R17",
     "marque": "BRIDGESTONE",
     "reference": "BR225/50R17",
-    "stock_total": 5,
+    "stock_total": 9,
     "stock_aouina": 5,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 600
   },
   {
@@ -2818,6 +2818,16 @@
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 700
+  },
+  {
+    "dimension": "225/60R18",
+    "marque": "HANKOOK",
+    "reference": "HK225/60R18",
+    "stock_total": 0,
+    "stock_aouina": 0,
+    "stock_dibou": 0,
+    "stock_ariana": 0,
+    "prix": 550
   },
   {
     "dimension": "225/65R17",
