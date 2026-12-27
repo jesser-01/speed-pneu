@@ -323,10 +323,10 @@
     "dimension": "175/65R14",
     "marque": "SEMPERIT",
     "reference": "SP175/65R14",
-    "stock_total": 28,
+    "stock_total": 38,
     "stock_aouina": 28,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 10,
     "prix": 225
   },
   {
@@ -703,10 +703,10 @@
     "dimension": "185/65R15",
     "marque": "GOODYEAR",
     "reference": "GD185/65R15",
-    "stock_total": 61,
+    "stock_total": 60,
     "stock_aouina": 30,
     "stock_dibou": 30,
-    "stock_ariana": 1,
+    "stock_ariana": 0,
     "prix": 280
   },
   {
@@ -933,10 +933,10 @@
     "dimension": "195/55R16",
     "marque": "HANKOOK",
     "reference": "HK195/55R16",
-    "stock_total": 4,
+    "stock_total": 8,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 8,
     "prix": 350
   },
   {
@@ -1033,20 +1033,20 @@
     "dimension": "195/65R15",
     "marque": "GOODYEAR",
     "reference": "GD195/65R15",
-    "stock_total": 20,
+    "stock_total": 17,
     "stock_aouina": -1,
     "stock_dibou": 13,
-    "stock_ariana": 8,
+    "stock_ariana": 5,
     "prix": 290
   },
   {
     "dimension": "195/65R15",
     "marque": "HANKOOK",
     "reference": "HK195/65R15",
-    "stock_total": 11,
+    "stock_total": 9,
     "stock_aouina": 6,
     "stock_dibou": 0,
-    "stock_ariana": 5,
+    "stock_ariana": 3,
     "prix": 280
   },
   {
@@ -1093,10 +1093,10 @@
     "dimension": "195/65R15",
     "marque": "WESTLAKE",
     "reference": "WL195/65R15",
-    "stock_total": 2,
+    "stock_total": 0,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 2,
+    "stock_ariana": 0,
     "prix": 240
   },
   {
@@ -1213,10 +1213,10 @@
     "dimension": "205/45R17",
     "marque": "DUNLOP",
     "reference": "DP205/45R17",
-    "stock_total": 4,
+    "stock_total": 8,
     "stock_aouina": 4,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 4,
     "prix": 450
   },
   {
@@ -1315,8 +1315,8 @@
     "reference": "HK205/50R17",
     "stock_total": 10,
     "stock_aouina": 4,
-    "stock_dibou": 4,
-    "stock_ariana": 2,
+    "stock_dibou": 0,
+    "stock_ariana": 6,
     "prix": 400
   },
   {
@@ -1353,10 +1353,10 @@
     "dimension": "205/55R16",
     "marque": "BARUM",
     "reference": "BM205/55R16",
-    "stock_total": 0,
+    "stock_total": 2,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 2,
     "prix": 260
   },
   {
@@ -1413,10 +1413,10 @@
     "dimension": "205/55R16",
     "marque": "GOODYEAR",
     "reference": "GD205/55R16",
-    "stock_total": 51,
+    "stock_total": 49,
     "stock_aouina": 10,
     "stock_dibou": 37,
-    "stock_ariana": 4,
+    "stock_ariana": 2,
     "prix": 290
   },
   {
@@ -1603,10 +1603,10 @@
     "dimension": "205/60R16",
     "marque": "HANKOOK",
     "reference": "HK205/60R16",
-    "stock_total": 12,
+    "stock_total": 20,
     "stock_aouina": 4,
     "stock_dibou": 0,
-    "stock_ariana": 8,
+    "stock_ariana": 16,
     "prix": 350
   },
   {
@@ -2073,10 +2073,10 @@
     "dimension": "215/65R16",
     "marque": "HANKOOK",
     "reference": "HK215/65R16",
-    "stock_total": 10,
+    "stock_total": 13,
     "stock_aouina": 3,
     "stock_dibou": 0,
-    "stock_ariana": 7,
+    "stock_ariana": 10,
     "prix": 370
   },
   {
@@ -2233,10 +2233,10 @@
     "dimension": "215/70R15C",
     "marque": "SEMPERIT",
     "reference": "SP215/70R15C",
-    "stock_total": 7,
+    "stock_total": 5,
     "stock_aouina": 3,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 2,
     "prix": 490
   },
   {
@@ -2403,10 +2403,10 @@
     "dimension": "225/45R17",
     "marque": "GOODYEAR",
     "reference": "GD225/45R17",
-    "stock_total": 18,
+    "stock_total": 17,
     "stock_aouina": 4,
     "stock_dibou": 12,
-    "stock_ariana": 2,
+    "stock_ariana": 1,
     "prix": 410
   },
   {
@@ -2923,10 +2923,10 @@
     "dimension": "235/45R17",
     "marque": "HANKOOK",
     "reference": "HK235/45R17",
-    "stock_total": 2,
+    "stock_total": 4,
     "stock_aouina": 2,
     "stock_dibou": 0,
-    "stock_ariana": 0,
+    "stock_ariana": 2,
     "prix": 450
   },
   {
@@ -3113,10 +3113,10 @@
     "dimension": "235/60R18",
     "marque": "HANKOOK",
     "reference": "HK235/60R18",
-    "stock_total": 4,
+    "stock_total": 8,
     "stock_aouina": 0,
     "stock_dibou": 0,
-    "stock_ariana": 4,
+    "stock_ariana": 8,
     "prix": 550
   },
   {
@@ -3163,10 +3163,10 @@
     "dimension": "245/40R19",
     "marque": "HANKOOK",
     "reference": "HK245/40R19",
-    "stock_total": 3,
+    "stock_total": 7,
     "stock_aouina": 2,
     "stock_dibou": 0,
-    "stock_ariana": 1,
+    "stock_ariana": 5,
     "prix": 750
   },
   {
