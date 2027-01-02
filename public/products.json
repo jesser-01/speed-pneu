@@ -77,7 +77,7 @@
     "stock_aouina": 9,
     "stock_dibou": 0,
     "stock_ariana": 4,
-    "prix": 200
+    "prix": 210
   },
   {
     "dimension": "165/65R14",
@@ -97,7 +97,7 @@
     "stock_aouina": 23,
     "stock_dibou": 12,
     "stock_ariana": 4,
-    "prix": 200
+    "prix": 210
   },
   {
     "dimension": "165/65R14",
@@ -783,8 +783,8 @@
     "dimension": "185/70R14",
     "marque": "RADIAL",
     "reference": "RD185/70R14",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 230
@@ -823,8 +823,8 @@
     "dimension": "185R14C",
     "marque": "RADIAL",
     "reference": "RD185R14C",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 330
@@ -1183,8 +1183,8 @@
     "dimension": "195R14C",
     "marque": "RADIAL",
     "reference": "RD195R14C",
-    "stock_total": 1,
-    "stock_aouina": 1,
+    "stock_total": 2,
+    "stock_aouina": 2,
     "stock_dibou": 0,
     "stock_ariana": 0,
     "prix": 340
@@ -2627,7 +2627,7 @@
     "stock_aouina": 4,
     "stock_dibou": 0,
     "stock_ariana": 0,
-    "prix": 425
+    "prix": 450
   },
   {
     "dimension": "225/50R17",
